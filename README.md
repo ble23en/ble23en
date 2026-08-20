@@ -117,14 +117,6 @@ Don Bosco Institute of Technology (Mumbai University) — Mumbai, India | *Jul 2
 
 ---
 
-## 📊 GitHub Stats
-
-![Blessen's GitHub Stats](https://github-readme-stats.vercel.app/api?username=ble23en&show_icons=true&theme=default)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ble23en&layout=compact)
-
----
-
-<div align="center">
 
 *Let's connect and turn data into decisions!*
 
